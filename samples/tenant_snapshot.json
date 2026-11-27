@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-01",
+  "controls": {
+    "expected_emergency_accounts": 2,
+    "maximum_signature_age_days": 2,
+    "maximum_privileged_sign_in_age_days": 45
+  },
+  "users": [
+    {
+      "id": "user-001",
+      "account_enabled": true,
+      "privileged": true,
+      "emergency_access": false,
+      "mfa_registered": false,
+      "last_sign_in_days_ago": 3
+    },
+    {
+      "id": "user-002",
+      "account_enabled": true,
+      "privileged": false,
+      "emergency_access": false,
+      "mfa_registered": true,
+      "last_sign_in_days_ago": 8
+    },
+    {
+      "id": "emergency-001",
+      "account_enabled": true,
+      "privileged": true,
+      "emergency_access": true,
+      "mfa_registered": false,
+      "last_sign_in_days_ago": 14
+    }
+  ],
+  "devices": [
+    {
+      "id": "device-001",
+      "managed": true,
+      "compliant": true,
+      "defender_onboarded": true,
+      "signature_age_days": 1
+    },
+    {
+      "id": "device-002",
+      "managed": true,
+      "compliant": false,
+      "defender_onboarded": true,
+      "signature_age_days": 5
+    },
+    {
+      "id": "device-003",
+      "managed": false,
+      "compliant": false,
+      "defender_onboarded": false,
+      "signature_age_days": null
+    }
+  ]
+}
